@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+	"item": "create:cardboard_block"
+    },
+    "result": {
+        "id": "minecraft:paper",
+        "count": 9
+    }
+}
